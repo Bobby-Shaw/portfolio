@@ -15,7 +15,7 @@ export default function ProjectPage() {
         return (
             <>
                 <Navbar />
-                <section className="px-5 py-10 sm:px-10 flex flex-col gap-12 w-full max-w-3xl ml-auto mr-auto">
+                <section className="px-5 pt-10 pb-24 sm:px-10 sm:pb-32 flex flex-col gap-12 w-full max-w-3xl ml-auto mr-auto">
                     <Link to="/">
                         <div className="cursor-pointer flex flex-row items-center border-b border-b-transparent transition-colors duration-150 ease-in-out hover:border-b-accent w-fit">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1" stroke="currentColor" className="size-6 text-accent">
@@ -25,7 +25,7 @@ export default function ProjectPage() {
                        </div>
                     </Link>
                     <section className="flex flex-col gap-10">
-                        <h1 className="text-4xl sm:text-5xl">{object.projectName}</h1>
+                        <h1 className="heading-serif text-6xl sm:text-7xl">{object.projectName}</h1>
                         <a href={`${object.gitUrl}`} target="_blank" className="btn">
                             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
                                  className="bi bi-github" viewBox="0 0 16 16">
