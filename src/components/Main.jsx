@@ -18,7 +18,8 @@ export default function Main() {
                             key={project.slug}
                             slug={project.slug}
                             name={project.projectName}
-                            language={project.mainLanguage}
+                            summary={project.summary}
+                            techStack={project.techStack}
                             img={project.imgUrl}
                         />
                     ))}

@@ -13,8 +13,8 @@ export default function Hero() {
                 <p className="bio mt-8">
                     Check out some of the things I have built throughout my coding journey.
                     I started to get a taste of coding in secondary school where I would
-                    learn the basic of python scripting. I eventually moved onto to teaching
-                    myself web development as well as enrolling into the University of Chester
+                    learn the basics of Python scripting. I eventually moved on to teaching
+                    myself web development as well as enrolling at the University of Chester
                     as a Computer Science student.
                 </p>
             </div>
