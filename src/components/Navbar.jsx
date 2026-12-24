@@ -37,7 +37,7 @@ export default function Navbar() {
             >
                 {links.map(link => (
                     <li key={link.name}>
-                        <a href={link.href} target="_blank" className="nav-item" onClick={() => setOpen(false)}>
+                        <a href={link.href} download={link.download} target={link.download ? undefined : "_blank"} className="nav-item" onClick={() => setOpen(false)}>
                             <svg className="nav-logo" viewBox={link.viewBox} aria-hidden="true">
                                 <path fillRule="evenodd" d={link.iconPath} />
                             </svg>

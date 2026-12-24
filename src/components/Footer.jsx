@@ -13,7 +13,7 @@ export default function Footer() {
                     <ul className="list-none flex flex-wrap gap-x-4 gap-y-1 -mx-3.5 font-medium text-base">
                         {links.map(link => (
                             <li key={link.name}>
-                                <a href={link.href} target="_blank" className="nav-item">
+                                <a href={link.href} download={link.download} target={link.download ? undefined : "_blank"} className="nav-item">
                                     <svg className="nav-logo" viewBox={link.viewBox} aria-hidden="true">
                                         <path fillRule="evenodd" d={link.iconPath} />
                                     </svg>
