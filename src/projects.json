@@ -1,5 +1,6 @@
 [
   {
+    "slug": "donkey-kong",
     "projectName": "Donkey Kong Remake",
     "description": "I built this Donkey Kong remake as part of my project I completed for my A-level's in Computer Science. We were tasked with developing and documenting a 2D video-game in Python using a 2D-graphics known as Pygame. For my project I decided to build a remake of Donkey Kong as I was interested in 8-bit video games at the time and thought it would be an achievable goal. The project spanned over the course of 2 years where I had to plan, design, develop, test and evaluate my project.",
     "gitUrl": "https://github.com/Bobby-Shaw/Donkey-Kong",
@@ -10,6 +11,7 @@
     "reflection": "Over the course of my project timeline, I tacked with hundreds and nearly thousands of lines of code manually. It felt nearly impossible to finish halfway through. "
   },
   {
+    "slug": "portfolio",
     "projectName": "Portfolio",
     "description": "This is a React-based project where I aim to show off some of the things that I have created over the course of my coding journey. This allows any user to see projects that I've made.",
     "gitUrl": "https://github.com/Bobby-Shaw/portfolio",
@@ -20,6 +22,7 @@
     "reflection": "This has made me think about what I want people to see from me as someone who aspires to be a software engineer. I've had to think about how I present myself towards other people."
   },
   {
+    "slug": "strava-stats",
     "projectName": "Strava Stats",
     "description": "This is a Node.js project that allows me to pull my own personal Strava data using Strava's REST API and display it on a web interface. This was meant a small learning project as I challenged myself to learn Node.js and see if I could gather my run data using Strava's API and display each run activity.",
     "gitUrl": "https://github.com/Bobby-Shaw/strava-stats",
