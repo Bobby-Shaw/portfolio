@@ -5,7 +5,7 @@ export default function Hero() {
         <header className="hero min-h-svh flex flex-col">
             <Navbar />
             <div className="flex-1 flex flex-col items-center justify-center px-5 pt-7.5 pb-20 sm:px-10 sm:pb-24">
-                <img className="size-48 rounded-full object-cover object-[center_25%]" src="/profile-pic.jpg" alt="profile picture of bobby shaw" />
+                <img className="size-48 rounded-full shadow-[0_8px_30px_rgba(0,0,0,0.35)] object-cover object-[center_25%]" src="/profile-pic.jpg" alt="profile picture of bobby shaw" />
                 <h1 className="text-5xl sm:text-6xl mt-5 text-center">Bobby Shaw</h1>
                 <p className="tagline mt-3 max-w-2xl text-3xl sm:text-4xl leading-tight text-center text-balance text-accent-strong">
                     Looking to build a better future for everyone through technology
