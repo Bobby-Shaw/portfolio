@@ -1,5 +1,8 @@
+import { Link } from "react-router-dom"
 import ProjectCard from "./ProjectCard.jsx"
+import PostCard from "./PostCard.jsx"
 import projects from "../projects.json"
+import posts from "../lib/posts.js"
 
 
 export default function Main() {
@@ -25,6 +28,18 @@ export default function Main() {
                     ))}
                 </div>
             </section>
+            {posts.length > 0 && (
+                <section className="max-w-6xl mx-auto mt-20 sm:mt-28">
+                    <h1 className="heading-serif text-6xl sm:text-7xl">Blog</h1>
+                    <p className="mt-5 max-w-2xl">
+                        Sharing what I have learned on the way and sharing my experiences with others.
+                    </p>
+                    <div className="mt-10 grid grid-cols-1 lg:grid-cols-3 sm:grid-cols-2 gap-7">
+                        {posts.slice(0, 3).map(post => <PostCard key={post.slug} post={post} />)}
+                    </div>
+                    <Link to="/blog" className="btn mt-10">View all posts</Link>
+                </section>
+            )}
         </main>
     )
 }

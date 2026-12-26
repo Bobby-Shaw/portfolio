@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react"
 import { Link } from "react-router-dom"
+import SiteLink from "./SiteLink.jsx"
 import links from "../links.json"
 
 export default function Navbar() {
@@ -20,7 +21,7 @@ export default function Navbar() {
 
             <button
                 type="button"
-                className="sm:hidden p-2 -mr-2 cursor-pointer"
+                className="md:hidden p-2 -mr-2 cursor-pointer"
                 aria-label={open ? "Close menu" : "Open menu"}
                 aria-expanded={open}
                 aria-controls="nav-links"
@@ -33,16 +34,11 @@ export default function Navbar() {
 
             <ul
                 id="nav-links"
-                className={`${open ? "flex" : "hidden"} list-none flex-col gap-1 absolute top-full inset-x-5 p-2 bg-surface border border-gray-200 rounded-2xl shadow-3xl sm:static sm:flex sm:flex-row sm:gap-4 sm:p-0 sm:border-0 sm:bg-transparent sm:shadow-none`}
+                className={`${open ? "flex" : "hidden"} list-none flex-col gap-1 absolute top-full inset-x-5 p-2 bg-surface border border-gray-200 rounded-2xl shadow-3xl md:static md:flex md:flex-row md:gap-4 md:p-0 md:border-0 md:bg-transparent md:shadow-none`}
             >
                 {links.map(link => (
                     <li key={link.name}>
-                        <a href={link.href} download={link.download} target={link.download ? undefined : "_blank"} className="nav-item" onClick={() => setOpen(false)}>
-                            <svg className="nav-logo" viewBox={link.viewBox} aria-hidden="true">
-                                <path fillRule="evenodd" d={link.iconPath} />
-                            </svg>
-                            <span>{link.name}</span>
-                        </a>
+                        <SiteLink link={link} onClick={() => setOpen(false)} />
                     </li>
                 ))}
             </ul>

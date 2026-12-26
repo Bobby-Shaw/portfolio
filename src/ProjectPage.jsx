@@ -1,6 +1,7 @@
-import { useParams, Link } from "react-router-dom"
+import { useParams } from "react-router-dom"
 import Navbar from "./components/Navbar.jsx"
 import Footer from "./components/Footer.jsx"
+import BackLink from "./components/BackLink.jsx"
 import Tag from "./components/Tag.jsx"
 import NotFound from "./components/NotFound.jsx";
 import projects from "./projects.json"
@@ -16,14 +17,7 @@ export default function ProjectPage() {
             <>
                 <Navbar />
                 <section className="px-5 pt-10 pb-24 sm:px-10 sm:pb-32 flex flex-col gap-12 w-full max-w-3xl ml-auto mr-auto">
-                    <Link to="/">
-                        <div className="cursor-pointer flex flex-row items-center border-b border-b-transparent transition-colors duration-150 ease-in-out hover:border-b-accent w-fit">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1" stroke="currentColor" className="size-6 text-accent">
-                                <path strokeLinecap="round" strokeLinejoin="round" d="M6.75 15.75 3 12m0 0 3.75-3.75M3 12h10" />
-                            </svg>
-                            <span className="">Go Back</span>
-                       </div>
-                    </Link>
+                    <BackLink to="/">Go Back</BackLink>
                     <section className="flex flex-col gap-10">
                         <h1 className="heading-serif text-6xl sm:text-7xl">{object.projectName}</h1>
                         <a href={`${object.gitUrl}`} target="_blank" className="btn">

@@ -1,5 +1,11 @@
 [
   {
+    "name": "Blog",
+    "to": "/blog",
+    "viewBox": "0 0 24 24",
+    "iconPath": "M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM13 3.5V9h5.5zM8 12v2h8v-2zM8 16v2h5v-2z"
+  },
+  {
     "name": "GitHub",
     "href": "https://github.com/Bobby-Shaw",
     "viewBox": "0 0 16 16",

@@ -10,6 +10,7 @@ My personal portfolio site, where I show the projects I've built, how they work 
 
 - A page for each project, with a screenshot, features, tech stack and what I learned
 - Responsive layout, with a burger menu on smaller screens
+- Blog, with posts written in Markdown
 - Downloadable CV
 - Project and link content stored in JSON, so it can be updated without touching the components
 
@@ -46,9 +47,13 @@ Then open the address shown in the terminal, usually `http://localhost:5173`.
 ```
 public/            Images and CV
 src/
-  components/      Navbar, hero, project cards, footer and other UI
+  components/      Navbar, hero, cards, footer and other UI
+  lib/             Post loading and page titles
+  posts/           Blog posts, one Markdown file each
   App.jsx          Homepage
   ProjectPage.jsx  Page for a single project
+  BlogPage.jsx     List of blog posts
+  PostPage.jsx     Page for a single post
   main.jsx         Entry point and routes
   projects.json    Project content
   links.json       Navbar and footer links
@@ -75,6 +80,22 @@ src/
 ```
 
 The card and the page at `/project/my-project` are created from that entry. Each `slug` needs to be unique.
+
+## Adding a blog post
+
+Add a Markdown file to `src/posts/`, starting with these details:
+
+```markdown
+---
+title: My first post
+date: 2027-01-05
+summary: One sentence shown on the post card.
+---
+
+The post starts here.
+```
+
+All three details are needed, and the date must be written as year-month-day. The filename becomes the address, so `my-first-post.md` appears at `/blog/my-first-post`. Images go in `public/blog/`.
 
 ## Contact
 
